@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@media (max-width:760px) {
+    html,body{
+    height: 100%;
+    /* width: 100%; */
+
+}
+header{
+    height: 10vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+    margin-top: 1vh;
+    border-radius: 0.1vw;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hh1{
+    margin-top: 1vh;
+    color: white;
+    margin-left: 2vw;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.aa{
+    margin-right: 2vw;
+    justify-content: space-between;
+    margin-top: 2vh;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    margin: 2vw;
+    font-weight: bold;
+}
+button{
+    text-decoration: none;
+    background-color: rgb(72, 59, 59);
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border: none;
+}
+main{
+    height: 80vh;
+    width: 100vw;
+}
+.div1{
+    height: 30vh;
+    width: 100vw;
+      background-image: url("./planepage\ for\ ser.jpg");
+      
+      background-repeat: no-repeat;
+      background-size: cover;
+      /* background-attachment: fixed; */
+      justify-items: center; 
+}
+.div1 h2{
+    padding-top: 10vh;
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+}
+.div1 p{
+    font-size: large;
+    font-weight: bold;
+    color: #333;
+    margin-left: 4vw;
+}
+.div2{
+    height: 50vh;
+    width: 100vw;
+    background: linear-gradient(50deg, rgb(152, 219, 246));
+      
+}
+.div2 {
+  text-align: center;
+  padding: 4vh 2vw;
+  background-color: #f8f9fa;
+  
+}
+.div2h2 h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1vh;
+  position: relative;
+}
+.div2d1{
+    /* display: flex; */
+    justify-content: space-between;
+    padding-right: 2vw;
+    
+}
+
+.web, .app, .digi {
+  background-color: #ffffff;
+  border: 1vh solid #ddd;
+  border-radius: 2vh;
+  padding: 2vh;
+  /* width: 20vw; */
+  box-shadow: 0 4vh 8vw rgba(0,0,0,0.1);
+  margin-bottom: 1vh;
+}
+.foot{
+    height: 12vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+}
+.foot h5{
+    margin-top: 5vh;
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
+.foot p{
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
+}
+
+
+@media (min-width:760px) {
+    html,body{
+    height: 100%;
+    width: 100%;
+
+}
+header{
+    height: 10vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+    margin-top: 1vh;
+    border-radius: 0.1vw;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hh1{
+    margin-top: 1vh;
+    color: white;
+    margin-left: 2vw;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.aa{
+    margin-right: 2vw;
+    justify-content: space-between;
+    margin-top: 2vh;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    margin: 2vw;
+    font-weight: bold;
+}
+button{
+    text-decoration: none;
+    background-color: rgb(72, 59, 59);
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border: none;
+}
+main{
+    height: 80vh;
+    width: 100vw;
+}
+.div1{
+    height: 40vh;
+    width: 100vw;
+      background-image: url("./planepage\ for\ ser.jpg");
+      
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      justify-items: center; 
+}
+.div1 h2{
+    padding-top: 10vh;
+    font-size: 3rem;
+    font-weight: bold;
+    color: #333;
+}
+.div1 p{
+    font-size: large;
+    font-weight: bold;
+    color: #333;
+}
+.div2{
+    height: 50vh;
+    width: 100vw;
+    background: linear-gradient(50deg, rgb(152, 219, 246));
+      
+}
+.div2 {
+  text-align: center;
+  padding: 4vh 2vw;
+  background-color: #f8f9fa;
+  
+}
+.div2h2 h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 4vh;
+  position: relative;
+}
+.div2d1{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 2vw;
+}
+
+.web, .app, .digi {
+  background-color: #ffffff;
+  border: 1vh solid #ddd;
+  border-radius: 10px;
+  padding: 2vh;
+  width: 20vw;
+  box-shadow: 0 4vh 8vw rgba(0,0,0,0.1);
+}
+.foot{
+    height: 12vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+}
+.foot h5{
+    margin-top: 5vh;
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
+.foot p{
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
+}

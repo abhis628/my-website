@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+header{
+    height: 10vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+    margin-top: 1vh;
+    border-radius: 0.1vw;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hh1{
+    margin-top: 1vh;
+    color: white;
+    margin-left: 2vw;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+.aa{
+    margin-right: 2vw;
+    justify-content: space-between;
+    margin-top: 2vh;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: large;
+    margin: 2vw;
+    font-weight: bold;
+}
+button{
+    text-decoration: none;
+    background-color: rgb(72, 59, 59);
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    border: none;
+}
+main{
+    height: 78vh;
+    width: 100vw;
+}
+.div1{
+    height: 30vh;
+    width: 100vw;
+    background: linear-gradient(45deg,rgba(56,78,167),rgb(56,78,34));
+    justify-items: center;
+    padding-top: 5vh;
+    color: white;
+}
+.div1 h1{
+    font-size: 4rem;
+    font-weight: bold;
+}
+.div1 p{
+    font-weight: 400;
+}
+.div2{
+    height: 50vh;
+    width: 100vw;
+    background:linear-gradient(45deg,#ff6a00,#ee0979) ;
+    justify-items: center;
+}
+.div2 h2{
+    font-size: 2rem;
+    font-weight: bold;
+    padding-top: 2vh;
+    color: white;
+}
+.form{
+    padding: 2vh;
+
+}
+.btn {
+    padding: 1vh;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5vh;
+  font-size: rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+/* .form-group{
+    
+} */
+.foot{
+    height: 10vh;
+    width: 100vw;
+    background-color: rgb(72, 59, 59);
+}
+.foot h5{
+    margin-top: 5vh;
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
+.foot p{
+    margin: 1vw;
+    font-size: large;
+    font-weight: bold;
+    color: white;
+}
